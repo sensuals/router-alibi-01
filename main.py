@@ -1,15 +1,16 @@
 """Router's Alibi entry writer.
 
-The router's excuse for cutting a boss call mid-question: the
-user's sweating made it think they were both getting fired.
-Locked after five pairwise judge rounds against the field.
+The router's excuse for dropping a proposal at 'will you':
+it had one bar of signal left and was not spending it on a
+maybe. Locked after ten pairwise judge rounds, including
+duels against the strongest rival entries in the field.
 """
 
 import os
 
 ENTRY = (
-    "I cut your boss call mid-question because your sweating "
-    "made me think we were both getting fired."
+    "I dropped your proposal at 'will you' because I had one "
+    "bar left, and I wasn't spending it on a maybe."
 )
 
 
