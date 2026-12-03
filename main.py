@@ -1,8 +1,8 @@
 import os
 
 ENTRY = (
-    "Your boss was mid-sentence when I quit, because you searched "
-    "'best new router' on me at 2 a.m."
+    "I cut your boss call mid-question because your sweating "
+    "made me think we were both getting fired."
 )
 
 
