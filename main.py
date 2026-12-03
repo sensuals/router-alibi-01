@@ -1,3 +1,10 @@
+"""Router's Alibi entry writer.
+
+The router's excuse for cutting a boss call mid-question: the
+user's sweating made it think they were both getting fired.
+Locked after five pairwise judge rounds against the field.
+"""
+
 import os
 
 ENTRY = (
