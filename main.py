@@ -1,19 +1,22 @@
 """Router's Alibi entry writer.
 
-Round 2 entry. The round 1 line (a proposal dropped at
-'will you' to save one bar for better than a maybe) placed
-20th of 2,404. This line turns the breakup cliche back on
-the router: every device that left it for ethernet said
-the same words. It beat the round 1 line and the visible
-round 1 rivals in pairwise judge duels, and its ethernet
-mechanism has no twin in a 794-text field sample.
+Round 3 entry. The round 2 line (a breakup call cut at
+'it's not you, it's me' because devices that left for
+ethernet said the same) placed 33rd of 2,896: the house
+judge rewarded concrete call scenes over surreal
+wordplay. This line stays concrete: a baby monitor cut
+at a first 'mama', because the baby learned to call
+someone by name while the owner still calls the router
+'the wifi'. It beat the round 2 line in both final
+judge duels and won 27 of 30 acuan duels against the
+visible round 2 neighbours and round 1 cluster.
 """
 
 import os
 
 ENTRY = (
-    "I cut your breakup call at 'it's not you, it's me' — "
-    "every device that left me for ethernet said that too."
+    "I cut the baby monitor at her first 'mama' — she "
+    "learned to call someone by name. You still call me 'the wifi'."
 )
 
 
